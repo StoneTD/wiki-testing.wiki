@@ -1,3 +1,4 @@
+[Go back home](https://github.com/StoneTD/wiki-testing/wiki)
 This one has a table
 Wow | A Table
 --- | ---
